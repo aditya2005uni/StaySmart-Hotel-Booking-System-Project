@@ -1,0 +1,7 @@
+com\example\hotel_booking_system\HotelBookingApplicationTests.class
+com\example\hotel_booking_system\controller\AuthControllerTest$1.class
+com\example\hotel_booking_system\service\BookingServiceTest.class
+com\example\hotel_booking_system\controller\BookingControllerTest.class
+com\example\hotel_booking_system\service\UserServiceTest.class
+com\example\hotel_booking_system\controller\AdminControllerTest.class
+com\example\hotel_booking_system\controller\AuthControllerTest.class
